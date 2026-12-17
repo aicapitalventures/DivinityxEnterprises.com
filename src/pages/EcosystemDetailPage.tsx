@@ -22,8 +22,8 @@ export function EcosystemDetailPage() {
   }
 
   return (
-    <div className="detail-grid">
-      <IdentityBadge entry={entry} large />
+    <div className={`detail-grid ${entry.logoPath ? '' : 'detail-grid--text-only'}`}>
+      {entry.logoPath ? <IdentityBadge entry={entry} large /> : null}
       <div>
         <p className="eyebrow">{entry.classification}</p>
         <h1 className="mt-5 font-heading text-4xl leading-tight text-champagne md:text-6xl">{entry.fullName}</h1>
@@ -39,6 +39,9 @@ export function EcosystemDetailPage() {
             <a href={entry.destinationUrl} target="_blank" rel="noopener noreferrer" className="button button--gold" aria-label={`Visit ${entry.fullName} website (opens in a new tab)`}>
               Visit website <span aria-hidden className="ml-2">↗</span>
             </a>
+          ) : null}
+           {entry.id === 'skillcircuit' ? (
+            <Link to="/contact" className="button button--gold">Discuss a business partnership</Link>
           ) : null}
           <Link to="/ecosystem" className="text-link inline-flex">← Back to Companies & Brands</Link>
         </div>

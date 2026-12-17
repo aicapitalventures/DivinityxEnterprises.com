@@ -2,7 +2,7 @@
 
 Repository identity: DivinityxEnterprises.com.
 
-Visibility: private repository.
+Visibility: public repository (verified 2026-12-17).
 
 Build mode: Lean.
 
@@ -31,3 +31,11 @@ Founder decision DXE-LINK-AUDIT-001, 2026-08-22:
 - No merge or deployment is authorized by this decision.
 
 Unresolved decisions: remaining logos, final SignalBreak operating status, Divinityx Manifestation classification, hosting provider, and corrected DNS/hosting for `divinityxenterprises.com` and `signalbreak.media`.
+
+Founder direction DXE-CORPORATE-RELEASE-002, 2026-12-17:
+
+- Prepare the existing corporate website for public release using the approved Build Room 02 implementation and GitHub Pages pathway.
+- Replace the corporate public contact address with executive@divinityxenterprises.com, subject to confirmation that the mailbox can receive mail.
+- Include SkillCircuit only as an in-development initiative of Divinityx Enterprises LLC, with an internal portfolio profile. No cash competitions, participant deposits, prizes, partner endorsements, licensing claims, or game engineering authorized.
+- Preserve protected source canon, legal classifications, visual identity and the $0 incremental cost boundary.
+- Founder visual review and final release approval remain required before merging or deploying.
