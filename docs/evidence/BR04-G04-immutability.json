@@ -1,0 +1,37 @@
+{
+  "sql": [
+    "DO $$ BEGIN BEGIN UPDATE commercial.agreement_versions SET body=body WHERE version='synthetic-v1'; RAISE EXCEPTION 'test failed'; EXCEPTION WHEN raise_exception THEN IF SQLERRM <> 'immutable record' THEN RAISE; END IF; END; END $$",
+    "DO $$ BEGIN BEGIN UPDATE commercial.payment_records SET amount=amount WHERE stripe_payment_id='pi_synthetic_ok'; RAISE EXCEPTION 'test failed'; EXCEPTION WHEN raise_exception THEN IF SQLERRM <> 'immutable record' THEN RAISE; END IF; END; END $$",
+    "DO $$ BEGIN BEGIN UPDATE commercial.agreement_acceptances SET consent_text=consent_text WHERE order_id='00000000-0000-4000-8000-000000000002'; RAISE EXCEPTION 'test failed'; EXCEPTION WHEN raise_exception THEN IF SQLERRM <> 'immutable record' THEN RAISE; END IF; END; END $$",
+    "SELECT has_function_privilege('dxe_notification_worker','commercial.claim_notifications(integer)','EXECUTE') AS legacy_claim,has_function_privilege('dxe_notification_worker','commercial.claim_notifications_v2(integer)','EXECUTE') AS current_claim"
+  ],
+  "result": {
+    "data": [
+      {
+        "rows": [],
+        "totalRowCount": 0,
+        "truncated": false
+      },
+      {
+        "rows": [],
+        "totalRowCount": 0,
+        "truncated": false
+      },
+      {
+        "rows": [],
+        "totalRowCount": 0,
+        "truncated": false
+      },
+      {
+        "rows": [
+          {
+            "legacy_claim": false,
+            "current_claim": true
+          }
+        ],
+        "totalRowCount": 1,
+        "truncated": false
+      }
+    ]
+  }
+}
