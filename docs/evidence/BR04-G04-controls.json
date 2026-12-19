@@ -1,0 +1,101 @@
+{
+  "data": [
+    {
+      "rows": [],
+      "totalRowCount": 0,
+      "truncated": false
+    },
+    {
+      "rows": [],
+      "totalRowCount": 0,
+      "truncated": false
+    },
+    {
+      "rows": [],
+      "totalRowCount": 0,
+      "truncated": false
+    },
+    {
+      "rows": [],
+      "totalRowCount": 0,
+      "truncated": false
+    },
+    {
+      "rows": [],
+      "totalRowCount": 0,
+      "truncated": false
+    },
+    {
+      "rows": [],
+      "totalRowCount": 0,
+      "truncated": false
+    },
+    {
+      "rows": [],
+      "totalRowCount": 0,
+      "truncated": false
+    },
+    {
+      "rows": [],
+      "totalRowCount": 0,
+      "truncated": false
+    },
+    {
+      "rows": [
+        {
+          "first_payment": true
+        }
+      ],
+      "totalRowCount": 1,
+      "truncated": false
+    },
+    {
+      "rows": [
+        {
+          "duplicate_payment": false
+        }
+      ],
+      "totalRowCount": 1,
+      "truncated": false
+    },
+    {
+      "rows": [
+        {
+          "state": "paid",
+          "payments": "1",
+          "notifications": "1"
+        }
+      ],
+      "totalRowCount": 1,
+      "truncated": false
+    },
+    {
+      "rows": [
+        {
+          "first_claim": "1"
+        }
+      ],
+      "totalRowCount": 1,
+      "truncated": false
+    },
+    {
+      "rows": [
+        {
+          "second_claim": "0"
+        }
+      ],
+      "totalRowCount": 1,
+      "truncated": false
+    },
+    {
+      "rows": [
+        {
+          "runtime_payment_write": false,
+          "worker_execute": true
+        }
+      ],
+      "totalRowCount": 1,
+      "truncated": false
+    }
+  ]
+}
