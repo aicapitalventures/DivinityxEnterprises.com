@@ -1,0 +1,54 @@
+{
+  "data": [
+    {
+      "rows": [],
+      "totalRowCount": 0,
+      "truncated": false
+    },
+    {
+      "rows": [
+        {
+          "id": "41ed89f7-b99c-4f73-9fbf-c41d0a976abb",
+          "lease_token": "61bede58-40f7-4d7e-a5f5-35bbe6c865f4",
+          "attempts": 1
+        },
+        {
+          "id": "da35e7cc-89f2-4b17-aa8b-893806ad7c48",
+          "lease_token": "c4edc924-94a0-4f65-a754-c2c05f3618a4",
+          "attempts": 2
+        }
+      ],
+      "totalRowCount": 2,
+      "truncated": false
+    },
+    {
+      "rows": [
+        {
+          "stale_token_accepted": false
+        }
+      ],
+      "totalRowCount": 1,
+      "truncated": false
+    },
+    {
+      "rows": [
+        {
+          "valid_token_accepted": true
+        }
+      ],
+      "totalRowCount": 1,
+      "truncated": false
+    },
+    {
+      "rows": [
+        {
+          "state": "sent",
+          "provider_message_id": "synthetic-message-004",
+          "completed": true
+        }
+      ],
+      "totalRowCount": 1,
+      "truncated": false
+    }
+  ]
+}
