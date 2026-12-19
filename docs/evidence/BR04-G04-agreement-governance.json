@@ -1,0 +1,57 @@
+{
+  "data": [
+    {
+      "rows": [],
+      "totalRowCount": 0,
+      "truncated": false
+    },
+    {
+      "rows": [],
+      "totalRowCount": 0,
+      "truncated": false
+    },
+    {
+      "rows": [],
+      "totalRowCount": 0,
+      "truncated": false
+    },
+    {
+      "rows": [],
+      "totalRowCount": 0,
+      "truncated": false
+    },
+    {
+      "rows": [],
+      "totalRowCount": 0,
+      "truncated": false
+    },
+    {
+      "rows": [],
+      "totalRowCount": 0,
+      "truncated": false
+    },
+    {
+      "rows": [],
+      "totalRowCount": 0,
+      "truncated": false
+    },
+    {
+      "rows": [
+        {
+          "state": "accepted"
+        }
+      ],
+      "totalRowCount": 1,
+      "truncated": false
+    },
+    {
+      "rows": [
+        {
+          "preserved_acceptances": "4"
+        }
+      ],
+      "totalRowCount": 1,
+      "truncated": false
+    }
+  ]
+}
